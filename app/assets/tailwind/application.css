@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Tell Tailwind where to scan for class names in Rails */
+@source "../../views/**/*";
+@source "../../helpers/**/*";
+@source "../../javascript/**/*";

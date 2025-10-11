@@ -1,0 +1,93 @@
+<div class="min-h-screen bg-white">
+  <header class="border-b">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <%= image_tag "/icon.svg", alt: "Storefront", class: "h-8 w-8" %>
+        <span class="text-xl font-semibold">Storefront</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="text-gray-600 hover:text-gray-900">About</a>
+        <a href="#catalog" class="text-gray-600 hover:text-gray-900">Catalog</a>
+        <a href="#compliance" class="text-gray-600 hover:text-gray-900">Compliance</a>
+        <a href="#contact" class="inline-flex items-center rounded-md bg-gray-900 px-3 py-2 text-white hover:bg-gray-800">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative isolate overflow-hidden">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
+              Responsible commerce, built on trust
+            </h1>
+            <p class="mt-4 text-lg leading-7 text-gray-600">
+              A modern storefront focusing on verified customers, transparent policies, and full compliance with all applicable laws and regulations.
+            </p>
+            <div class="mt-6 flex gap-3">
+              <a href="#catalog" class="inline-flex items-center rounded-md bg-gray-900 px-4 py-2 text-white hover:bg-gray-800">Browse catalog</a>
+              <a href="#compliance" class="inline-flex items-center rounded-md border border-gray-300 px-4 py-2 text-gray-700 hover:bg-gray-50">Compliance</a>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-xl border bg-gradient-to-br from-gray-50 to-gray-100"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="about" class="border-t">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-lg border p-6">
+            <h3 class="text-base font-semibold text-gray-900">Verified customers</h3>
+            <p class="mt-2 text-sm text-gray-600">Identity verification and eligibility checks to ensure lawful transactions.</p>
+          </div>
+          <div class="rounded-lg border p-6">
+            <h3 class="text-base font-semibold text-gray-900">Transparent policies</h3>
+            <p class="mt-2 text-sm text-gray-600">Clear terms, shipping, and returns information available before checkout.</p>
+          </div>
+          <div class="rounded-lg border p-6">
+            <h3 class="text-base font-semibold text-gray-900">Regulatory compliance</h3>
+            <p class="mt-2 text-sm text-gray-600">We follow all applicable federal, state, and local regulations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compliance -->
+    <section id="compliance" class="border-t bg-gray-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <h2 class="text-2xl font-bold text-gray-900">Compliance and safety</h2>
+        <ul class="mt-4 list-disc pl-5 text-gray-700 space-y-1 text-sm">
+          <li>All sales are subject to verification and background requirements where applicable.</li>
+          <li>Orders may be fulfilled through authorized, licensed partners where required by law.</li>
+          <li>We do not offer products in jurisdictions where prohibited.</li>
+        </ul>
+        <p class="mt-4 text-sm text-gray-600">This site is for demonstration purposes. Replace this content with your official policy pages and consult counsel before publishing.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="border-t">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="rounded-xl border p-6">
+          <h2 class="text-xl font-semibold text-gray-900">Get in touch</h2>
+          <p class="mt-2 text-sm text-gray-600">Have questions about verification, availability, or policies? Send us a note.</p>
+          <div class="mt-4">
+            <a href="mailto:contact@example.com" class="inline-flex items-center rounded-md bg-gray-900 px-4 py-2 text-white hover:bg-gray-800">Email us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 text-xs text-gray-500">
+      © <%= Time.current.year %> Storefront. Content for demonstration only.
+    </div>
+  </footer>
+</div>

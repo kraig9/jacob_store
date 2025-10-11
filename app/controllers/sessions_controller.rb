@@ -1,6 +1,15 @@
 class SessionsController < ApplicationController
-  allow_unauthenticated_access only: %i[ new create ]
+  allow_unauthenticated_access only: %i[ new create show ]
   rate_limit to: 10, within: 3.minutes, only: :create, with: -> { redirect_to new_session_url, alert: "Try again later." }
+
+  def show
+    # Redirect to dashboard if logged in, otherwise to login page
+    if authenticated?
+      redirect_to user_dashboard_path
+    else
+      redirect_to new_session_path
+    end
+  end
 
   def new
   end

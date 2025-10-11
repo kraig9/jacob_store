@@ -1,5 +1,5 @@
 class OrdersController < ApplicationController
-  before_action :set_order, only: [:show, :edit, :update, :destroy]
+  before_action :set_order, only: [ :show, :edit, :update, :destroy ]
 
   def index
     @orders = Current.session.user.orders.order(created_at: :desc)
@@ -14,11 +14,11 @@ class OrdersController < ApplicationController
 
   def create
     @order = Current.session.user.orders.build(order_params)
-    
+
     if @order.save
-      redirect_to user_dashboard_path, notice: 'Order was successfully created.'
+      redirect_to user_dashboard_path, notice: "Order was successfully created."
     else
-      redirect_to user_dashboard_path, alert: 'There was an error creating your order.'
+      redirect_to user_dashboard_path, alert: "There was an error creating your order."
     end
   end
 
@@ -27,7 +27,7 @@ class OrdersController < ApplicationController
 
   def update
     if @order.update(order_params)
-      redirect_to @order, notice: 'Order was successfully updated.'
+      redirect_to @order, notice: "Order was successfully updated."
     else
       render :edit, status: :unprocessable_entity
     end
@@ -35,7 +35,7 @@ class OrdersController < ApplicationController
 
   def destroy
     @order.destroy
-    redirect_to user_dashboard_path, notice: 'Order was successfully deleted.'
+    redirect_to user_dashboard_path, notice: "Order was successfully deleted."
   end
 
   private

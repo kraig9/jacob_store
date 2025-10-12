@@ -6,10 +6,11 @@ if Rails.env.development?
   [
     { email_address: "one@example.com", password: "password" },
     { email_address: "two@example.com", password: "password" },
-    { email_address: "admin@example.com", password: "adminpass", admin: true }
+  { email_address: "admin@example.com", password: "adminpass", admin: true, admin_group: "main" }
   ].each do |attrs|
     user = User.find_or_initialize_by(email_address: attrs[:email_address])
-    user.admin = attrs[:admin] || false
+  user.admin = attrs[:admin] || false
+  user.admin_group = attrs[:admin_group] if attrs[:admin_group]
     if user.new_record?
       user.password = attrs[:password]
       user.password_confirmation = attrs[:password]

@@ -1,4 +1,8 @@
 Rails.application.routes.draw do
+  namespace :admin do
+    resources :products
+    resources :orders, only: [ :index, :new, :create ]
+  end
   resource :session
   resources :passwords, param: :token
   resources :users, only: [ :new, :create, :show ]

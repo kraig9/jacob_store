@@ -1,0 +1,31 @@
+<div class="max-w-4xl mx-auto py-10">
+  <h1 class="text-2xl font-bold mb-6">Admin: Product Management</h1>
+  <div class="flex justify-end gap-4 mb-6">
+    <%= link_to "Add Product", new_admin_product_path, class: "bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-md shadow" %>
+    <%= link_to "Add Order", new_admin_order_path, class: "bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-md shadow" %>
+  </div>
+  <table class="min-w-full border rounded-lg">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="px-4 py-2 text-left">Title</th>
+        <th class="px-4 py-2 text-left">Price</th>
+        <th class="px-4 py-2 text-left">Available</th>
+        <th class="px-4 py-2 text-left">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @products.each do |product| %>
+        <tr class="border-t">
+          <td class="px-4 py-2"><%= product.title %></td>
+          <td class="px-4 py-2">$<%= number_with_precision(product.price, precision: 2) %></td>
+          <td class="px-4 py-2"><%= product.available? ? "Yes" : "No" %></td>
+          <td class="px-4 py-2">
+            <%= link_to "Edit", edit_admin_product_path(product), class: "text-blue-600 hover:underline mr-2" %>
+            <%= link_to "View", product_path(product), class: "text-green-600 hover:underline mr-2" %>
+            <%= link_to "Delete", admin_product_path(product), method: :delete, data: { confirm: "Are you sure?" }, class: "text-red-600 hover:underline" %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>

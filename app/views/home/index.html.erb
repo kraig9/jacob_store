@@ -2,8 +2,8 @@
   <header class="border-b">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <%= image_tag "/icon.svg", alt: "Storefront", class: "h-8 w-8" %>
-        <span class="text-xl font-semibold">Storefront</span>
+        <%= image_tag "/images.png", alt: "Storefront", class: "h-8 w-8" %>
+        <span class="text-xl font-semibold">LRA State Armory</span>
       </div>
       <nav class="hidden md:flex items-center gap-6 text-sm">
         <a href="#about" class="text-gray-600 hover:text-gray-900">About</a>
@@ -39,7 +39,9 @@
             </div>
           </div>
           <div class="relative">
-            <div class="aspect-[4/3] w-full overflow-hidden rounded-xl border bg-gradient-to-br from-gray-50 to-gray-100"></div>
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-xl border">
+              <%= image_tag "/g4a4mr958lg71.jpg", alt: "Hero image", class: "h-full w-full object-cover" %>
+            </div>
           </div>
         </div>
       </div>
@@ -94,7 +96,7 @@
 
   <footer class="border-t">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 text-xs text-gray-500">
-      © <%= Time.current.year %> Storefront. Content for demonstration only.
+      © <%= Time.current.year %> Storefront. Blah Blah Blah legal bullshit.
     </div>
   </footer>
 </div>
